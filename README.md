@@ -6,6 +6,10 @@ Kenok Singko dirancang untuk mengubah instruksi cetak sehari-hari menjadi tiket 
 
 > **Status proyek — tahap perancangan.** Repositori ini berisi dokumentasi awal dan lisensi. Aplikasi belum bisa dijalankan. Fitur dan teknologi di bawah ini merupakan rencana pengembangan.
 
+## Panduan tim
+
+Mulai dari [AGENTS.md](AGENTS.md), [progres terakhir](docs/PROGRESS.md), dan [daftar tugas](docs/TASKS.md). Untuk memahami produk, baca [ruang lingkup](docs/PROJECT.md), [arsitektur](docs/ARCHITECTURE.md), dan [skenario uji agen AI](docs/AI_AGENT.md).
+
 ## Contoh pesanan
 
 > “Bang, cetak semua halaman, A4 hitam putih, satu sisi, 5 rangkap. Bisa diambil jam 1 siang?”
